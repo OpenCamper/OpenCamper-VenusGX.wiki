@@ -32,5 +32,5 @@ pip install paho-mqtt #Python MQTT
 #pip install pybluez #Bluetooth Modul
 pip install -U pymodbus #Modbus Library für BMS
 pip install astral #Sonnenstand berechnen
-pip install influx-client #Client für InfluxDB
+pip install influx #InfluxDB Modul
 ```
