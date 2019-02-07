@@ -32,4 +32,5 @@ pip install flux_led
 pip install pybluez
 pip install -U pymodbus #Modbus Library für BMS
 pip install astral #Sonnenstand berechnen
+pip install influx-client #Client für InfluxDB
 ```
