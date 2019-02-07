@@ -1,3 +1,10 @@
+## First Steps
+First we have to resize the disk:
+```
+/opt/victronenergy/swupdate-scripts/resize2fs.sh
+```
+
+## Install Softwares
 ### Install additional Python packages
 ```
 opkg update
