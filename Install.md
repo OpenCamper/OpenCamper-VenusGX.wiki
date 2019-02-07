@@ -28,8 +28,8 @@ python setup.py install
 ### Other Packages
 ```
 pip install paho-mqtt #Python MQTT
-pip install flux_led
-pip install pybluez
+#pip install flux_led #Modul für LED Stripes
+#pip install pybluez #Bluetooth Modul
 pip install -U pymodbus #Modbus Library für BMS
 pip install astral #Sonnenstand berechnen
 pip install influx-client #Client für InfluxDB
